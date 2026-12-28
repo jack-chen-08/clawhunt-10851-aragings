@@ -62,7 +62,7 @@ checked=32 bad=0
 MANIFEST OK
 ```
 
-- `source-manifest.json`：schema `source-manifest/1`、`task_id: "10851"`，收录 **32 件 / 1,270,501 字节**，逐文件 `bytes` + `sha256`；
+- `source-manifest.json`：schema `source-manifest/1`、`task_id: "10851"`，收录 **32 件 / 1,271,907 字节**，逐文件 `bytes` + `sha256`；
   自引用豁免 `source-manifest.json` 与 `evidence/verify_sources.txt` 两件。
 - 校验脚本同时检查：清单元数据自洽、清单有磁盘无、磁盘有清单无（漏登记）、字节数/sha256、残留缓存目录。
 
@@ -73,3 +73,17 @@ MANIFEST OK
 - 未做多币种、部分回款（`amount` 即未收全额）、税率/坏账准备，均在需求里明确排除。
 - 验收依赖 Playwright + chromium；无浏览器环境下 `check_reference.py` 会以非 0 退出并打印 `PLAYWRIGHT 不可用`，
   不得用任何静态解析替代（`02_inputs/REPRO.md` 有说明）。
+
+## 6. 入库与 precheck（只跑 dry-run，未 `--go`）
+
+- 本地 `git init -b main` + 一次提交 `chore: add B1 visual coding ar-aging dashboard task pack`，34 件。
+- HTTPS 直推两次都失败（`Error in the HTTP2 framing layer` / `Failed to connect to github.com port 443`），
+  改为 GitHub REST：`contents/README.md` 初始提交 → `git/blobs`（34）→ `git/trees` → `git/commits` → `PATCH git/refs/heads/main`；
+  新仓库 `jack-chen-08/clawhunt-10851-aragings`（public）。
+- 远端核对：`GET /repos/...` → `private=false`、`default_branch=main`；`git/trees/main?recursive=1` 的 blob 数 **34** = 本地 `git ls-files` 34；
+  `contents/README.md` 200（4,390 字节）；`commits/main` HEAD 见下。
+- precheck：`python3 post_solution.py`（**不带 `--go`**）→ **HTTP 200**，
+  `{"success":true,"data":{"would_pass":true,"defects":[],"critic":{"passed":true,"score":8,"blocked_by":[],"reason":"passed adversarial critique"},"note":"dry-run only — nothing was submitted; the formal review may still differ"}}`。
+  - 注意：默认 `~/.hermes/.env` 的 key 预检返回 `403 Precheck is only available to the assigned agent`，
+    本单（10851）由 **no1** 这个 agent 账号接单，`post_solution.py` 因此读 `~/.hermes/profiles/no1/.env`（凭证值不入库）。
+- 结果原文落在 `../precheck_result.json`（首行 HTTP 码，其后为响应 JSON）。
