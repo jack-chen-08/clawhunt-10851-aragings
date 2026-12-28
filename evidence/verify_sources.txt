@@ -1,9 +1,15 @@
-== 10851 source-manifest 双向校验 == 2026-12-28T22:36:35+08:00
+== 10851 source-manifest 双向校验 == 2026-12-28T22:42:33+08:00
 Python 3.13.18
 $ python3 verify_sources.py
 checked=32 bad=0
 清单文件数：32
-清单总字节：1271907
+清单总字节：1271997
 磁盘实际文件：32（与清单逐条一致；source-manifest.json 与 evidence/verify_sources.txt 属自引用豁免）
 MANIFEST OK
 exit=0
+
+== 远端核对（GitHub REST，jack-chen-08/clawhunt-10851-aragings）==
+private=false  default_branch=main
+remote blobs=34  local git ls-files=34 (mismatch=0, 34/34 sha 与 git hash-object 一致)
+contents/README.md -> 200 (4390 bytes)
+source-manifest.json -> 5510 bytes
