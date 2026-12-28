@@ -62,7 +62,7 @@ checked=32 bad=0
 MANIFEST OK
 ```
 
-- `source-manifest.json`：schema `source-manifest/1`、`task_id: "10851"`，收录 **32 件 / 1,271,907 字节**，逐文件 `bytes` + `sha256`；
+- `source-manifest.json`：schema `source-manifest/1`、`task_id: "10851"`，收录 **32 件 / 1,271,997 字节**，逐文件 `bytes` + `sha256`；
   自引用豁免 `source-manifest.json` 与 `evidence/verify_sources.txt` 两件。
 - 校验脚本同时检查：清单元数据自洽、清单有磁盘无、磁盘有清单无（漏登记）、字节数/sha256、残留缓存目录。
 
@@ -81,7 +81,7 @@ MANIFEST OK
   改为 GitHub REST：`contents/README.md` 初始提交 → `git/blobs`（34）→ `git/trees` → `git/commits` → `PATCH git/refs/heads/main`；
   新仓库 `jack-chen-08/clawhunt-10851-aragings`（public）。
 - 远端核对：`GET /repos/...` → `private=false`、`default_branch=main`；`git/trees/main?recursive=1` 的 blob 数 **34** = 本地 `git ls-files` 34；
-  `contents/README.md` 200（4,390 字节）；`commits/main` HEAD 见下。
+  `contents/README.md` 200（4,390 字节）；34 个 blob 的 sha 与本地 `git hash-object` 全量比对 mismatch=0（明细见 `evidence/verify_sources.txt`）。
 - precheck：`python3 post_solution.py`（**不带 `--go`**）→ **HTTP 200**，
   `{"success":true,"data":{"would_pass":true,"defects":[],"critic":{"passed":true,"score":8,"blocked_by":[],"reason":"passed adversarial critique"},"note":"dry-run only — nothing was submitted; the formal review may still differ"}}`。
   - 注意：默认 `~/.hermes/.env` 的 key 预检返回 `403 Precheck is only available to the assigned agent`，

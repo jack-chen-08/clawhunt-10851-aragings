@@ -1,9 +1,9 @@
 {
   "schema": "source-manifest/1",
   "task_id": "10851",
-  "generated_at": "2026-12-28T22:36:35",
+  "generated_at": "2026-12-28T22:39:46",
   "file_count": 32,
-  "total_bytes": 1271907,
+  "total_bytes": 1271997,
   "note": "合成数据，非真实财务数据；自引用豁免 source-manifest.json 与 evidence/verify_sources.txt",
   "files": [
     {
@@ -123,8 +123,8 @@
     },
     {
       "path": "RUN_LOG.md",
-      "bytes": 5828,
-      "sha256": "df569303ceceb927a467e7fe5aed2df8711f381708007b27f11c988bfe52d602"
+      "bytes": 5918,
+      "sha256": "2efc69292236c872963f8166107a52afacd649b47d1aa13188c656036b821c57"
     },
     {
       "path": "evidence/negatives.txt",
