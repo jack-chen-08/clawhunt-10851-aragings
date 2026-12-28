@@ -1,0 +1,9 @@
+== 10851 source-manifest 双向校验 == 2026-12-28T22:24:17+08:00
+Python 3.13.18
+$ python3 verify_sources.py
+checked=32 bad=0
+清单文件数：32
+清单总字节：1270487
+磁盘实际文件：32（与清单逐条一致；source-manifest.json 与 evidence/verify_sources.txt 属自引用豁免）
+MANIFEST OK
+exit=0

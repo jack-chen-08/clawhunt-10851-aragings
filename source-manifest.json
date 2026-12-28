@@ -1,0 +1,170 @@
+{
+  "schema": "source-manifest/1",
+  "task_id": "10851",
+  "generated_at": "2026-12-28T22:23:58",
+  "file_count": 32,
+  "total_bytes": 1270487,
+  "note": "合成数据，非真实财务数据；自引用豁免 source-manifest.json 与 evidence/verify_sources.txt",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 50,
+      "sha256": "7a367ba9154c09a2e6024ae5bd47fd53f007a3b14fa921148f2a61bdcac0a980"
+    },
+    {
+      "path": "01_requirement/原始需求.md",
+      "bytes": 5481,
+      "sha256": "85b6b2232718f79846021bdb6cca8a6ad68f083b4041b99c808452b9fe9e8e6f"
+    },
+    {
+      "path": "02_inputs/REPRO.md",
+      "bytes": 1982,
+      "sha256": "7351e8db9e6b91d3746d98329f137f78f27e0fcb255f2bc022de414fc5e8108a"
+    },
+    {
+      "path": "02_inputs/ar_ledger.csv",
+      "bytes": 8135,
+      "sha256": "7dbea71bdc0c3796d276836bb2f9905784c98819a663cdd7da58c4fb90138953"
+    },
+    {
+      "path": "02_inputs/data.json",
+      "bytes": 27232,
+      "sha256": "d4c3930edbd930314e667bb7c1878207d25b6b255bab5b27c58cbc7c1825e509"
+    },
+    {
+      "path": "02_inputs/palette.json",
+      "bytes": 619,
+      "sha256": "8c8e8f718ff3f0410f0dcc9ef1aab4ca2e986efc0698138c316b426861724938"
+    },
+    {
+      "path": "02_inputs/scene.json",
+      "bytes": 31392,
+      "sha256": "8cea4acb05bf2fa57604ea8228acd1fbacec179866b85ead487ecb9dd0158a64"
+    },
+    {
+      "path": "02_inputs/tools/gen_inputs.py",
+      "bytes": 12529,
+      "sha256": "7b14e4a497658218ede456205c972a2a8ed552813d582b445ba3e81ae419b3be"
+    },
+    {
+      "path": "02_inputs/tools/make_refs.py",
+      "bytes": 1972,
+      "sha256": "2be37c33c9536491a8d741a4249a635051c74e3ba13ebc710223c7ceb03aa42e"
+    },
+    {
+      "path": "02_inputs/参考图/参考图_01_当月_全部_堆积柱.png",
+      "bytes": 185079,
+      "sha256": "0299bfc4f748160498d2c88ff2725fee6e6cccecc3443311ef31185633772b2f"
+    },
+    {
+      "path": "02_inputs/参考图/参考图_02_近3月_重点客户_环形占比.png",
+      "bytes": 152277,
+      "sha256": "482aa86c9d242b5df977350db9b027e5f503f3c443e0832659ecb547b3612bbd"
+    },
+    {
+      "path": "02_inputs/参考图/参考图_03_当月_全部_桶选中61-90.png",
+      "bytes": 170024,
+      "sha256": "e7de0995da0f728d56f08bb6324ffa9fc366208a3c790b42c8de443f692094a5"
+    },
+    {
+      "path": "02_inputs/设计稿_账龄看板.md",
+      "bytes": 10595,
+      "sha256": "f197059eae800601b305d078c0928280ab2f46e83b9d3314070644a469449fbf"
+    },
+    {
+      "path": "03_reference/BUILD.md",
+      "bytes": 1737,
+      "sha256": "b918628b77a094777e7505650b01ada3ab48f6fefd936d2154c9529bcc420331"
+    },
+    {
+      "path": "03_reference/index.html",
+      "bytes": 3864,
+      "sha256": "8f0cfab8b88adfa99a990ce0250ef1796d23413f009792e86dd435e22f3a5466"
+    },
+    {
+      "path": "03_reference/src/app.js",
+      "bytes": 25391,
+      "sha256": "4a089a2110dd59beb6060fb67c67c70cc1ce1906b278857dbee1509600ddcf1f"
+    },
+    {
+      "path": "03_reference/src/data.js",
+      "bytes": 31542,
+      "sha256": "766dd4ca30c3c2719f39630c0101cbc14dc1a88d544d22e4c9d6be4dfbfe3ab9"
+    },
+    {
+      "path": "03_reference/src/styles.css",
+      "bytes": 6187,
+      "sha256": "bf02500cc51c48a9cfeb7c6cead72b0d9ab2a0ed449d44785e38c227c51a6087"
+    },
+    {
+      "path": "04_rubric/check_reference.py",
+      "bytes": 24835,
+      "sha256": "8077de5d9a21926a2490f843f6fafbd4b3b707966e61355fd64287465d963184"
+    },
+    {
+      "path": "04_rubric/rubric.md",
+      "bytes": 5677,
+      "sha256": "7a93d57a94318fe2d62ab04f07ed204692d0fef4f6a5466c38f89bee06a89ec0"
+    },
+    {
+      "path": "05_license/LICENSE",
+      "bytes": 1104,
+      "sha256": "4766172cfb797421b9ceabb5ca3c3a70e0853268fe03c28234a46197395c625d"
+    },
+    {
+      "path": "05_license/来源说明.md",
+      "bytes": 2743,
+      "sha256": "8df945ad61cc79b3fc6ba77e075cfea138ad4246aa6497b7d48798b1da3d0bee"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4390,
+      "sha256": "51eaa467c4e3a9b1951aa357c326d5e19f0bb8318edd6e725a5380eacdf2d741"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 4408,
+      "sha256": "467948eaf5e9bb26ccec09b6e1341c34ec9d516e894c0cbcefa8b9983fcee56e"
+    },
+    {
+      "path": "evidence/negatives.txt",
+      "bytes": 2324,
+      "sha256": "2f814c3b4f3f859bc40a0c669865d26e82ec36fa446bfa65cbb4aaf9196fd045"
+    },
+    {
+      "path": "evidence/run_evidence.sh",
+      "bytes": 1702,
+      "sha256": "65b9ba2ff9f4422a395dd241292e011c2cfd9005ef8ed43239c9b2c0ef0dbc46"
+    },
+    {
+      "path": "evidence/shots/ref_01_cur_all_stack.png",
+      "bytes": 185079,
+      "sha256": "0299bfc4f748160498d2c88ff2725fee6e6cccecc3443311ef31185633772b2f"
+    },
+    {
+      "path": "evidence/shots/ref_02_3m_key_donut.png",
+      "bytes": 152230,
+      "sha256": "22cb57b012430f558a316cd490fcc69c25b7324b1006ad0b54d0268a4bbe6e68"
+    },
+    {
+      "path": "evidence/shots/ref_03_bucket_b3.png",
+      "bytes": 189716,
+      "sha256": "bfefe6ae7364c1c3abeb095ba3b2acdb056d859fd5ecf55ed19174dcc1612bca"
+    },
+    {
+      "path": "evidence/verify_reference.json",
+      "bytes": 8500,
+      "sha256": "4ba30314139521b2e3e303ba488f17a9e021bd63ab20c217621104d1365e2661"
+    },
+    {
+      "path": "evidence/verify_reference.txt",
+      "bytes": 7290,
+      "sha256": "d543f87bb729b1841843fd0689266389a2274d349e9d0fcec565c67568ffdf56"
+    },
+    {
+      "path": "verify_sources.py",
+      "bytes": 4401,
+      "sha256": "3fae8dbae8b13f829e7e62498761cd1fba8b0c4b6d3f3fe0e195d787973629c1"
+    }
+  ]
+}

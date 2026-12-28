@@ -1,0 +1,29 @@
+{
+  "task_id": 10851,
+  "note": "合成数据，非真实财务数据（synthetic data, not real financial records）",
+  "palette": {
+    "bg": "#f4f6f9",
+    "panel": "#ffffff",
+    "ink": "#1b2430",
+    "muted": "#6b7885",
+    "line": "#e2e8f0",
+    "grid": "#eef2f6",
+    "accent": "#2f6fd0",
+    "b0": "#3aa17e",
+    "b1": "#e0a53a",
+    "b2": "#e2703a",
+    "b3": "#c94a4a",
+    "g_重点客户": "#2f6fd0",
+    "g_区域经销": "#5aa9a0",
+    "g_零星客户": "#9aa4b2",
+    "warn": "#c94a4a",
+    "warn_bg": "#fdecec",
+    "good": "#2f7d5f"
+  },
+  "bucket_keys": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+  ]
+}
